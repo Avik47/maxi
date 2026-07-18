@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 
 /* ------------------------------------------------------------------ */
 /*  Data                                                              */
@@ -373,6 +374,7 @@ export default function App() {
         <Leaderboard />
       </main>
       <Footer />
+      <Analytics />
     </>
   )
 }
